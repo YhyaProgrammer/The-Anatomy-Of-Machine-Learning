@@ -12,3 +12,14 @@ __pycache__/
 workshop_adapter/
 status_base/
 status_change/
+# JetBrains IDE settings
+.idea/
+*.iml
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
