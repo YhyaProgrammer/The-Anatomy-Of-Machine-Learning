@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pyc
+*.safetensors
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+workshop_adapter/
+status_base/
+status_change/
