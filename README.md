@@ -10,7 +10,7 @@ A practical textbook for readers who know basic Python but are new to machine le
 
 ## Start here
 
-- [Read or download the 368-page textbook](The_Anatomy_of_Machine_Learning.pdf)
+- [Read or download the 368-page textbook](The Anatomy of Machine Learning.pdf)
 - [Open the setup notebook](companion/notebooks/00_Getting_started.ipynb)
 - [Browse all notebooks](companion/notebooks)
 - [Browse standalone Python scripts](companion/scripts)
